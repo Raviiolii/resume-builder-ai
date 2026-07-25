@@ -103,7 +103,7 @@ class ValidateEmail(BaseModel):
 
 # ─── Scoring Engine ───────────────────────────────────────────────────────────
 
-KEYWORDS = [
+KEYWORDS = [  # Palabras clave en espanol para busqueda ATS
     "gestión", "liderazgo", "equipo", "resultados", "desarrollo",
     "análisis", "proyecto", "cliente", "ventas", "tecnología"
 ]
