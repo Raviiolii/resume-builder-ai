@@ -1,1 +1,31 @@
-{"resumes":[],"next_id":1}
+{
+  "resumes": [
+    {
+      "id": 1,
+      "created": "2026-07-23",
+      "updated": "2026-07-23",
+      "personal": {
+        "name": "",
+        "email": "",
+        "phone": "",
+        "location": "Ciudad de México, México",
+        "linkedin": "",
+        "website": ""
+      },
+      "professional_summary": "",
+      "experience": [],
+      "education": [],
+      "skills": [],
+      "languages": [
+        {
+          "name": "Español",
+          "level": "Nativo"
+        }
+      ],
+      "certifications": [],
+      "score": 0,
+      "suggestions": []
+    }
+  ],
+  "next_id": 2
+}
